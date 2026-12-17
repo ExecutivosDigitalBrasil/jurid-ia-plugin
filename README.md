@@ -38,9 +38,25 @@ Conecta o Claude ao seu escritório de advocacia na [Jurid.IA](https://www.jurid
 - O plugin contém apenas instruções em texto. Não instala programas nem roda código no seu computador.
 - A única conexão é com `https://sistema-api.juridia.com.br/api/mcp`, servidor da própria Jurid.IA.
 - Para responder, o Claude envia a esse servidor os termos da sua pesquisa e os dados da ação que você pediu. Ele recebe de volta os dados do escritório que o seu papel permite ver.
-- Registros financeiros são apenas contábeis: o plugin não paga, não transfere e não movimenta dinheiro.
-- Ações de risco, como excluir um cliente, enviar uma proposta ou aceitar um lead, pedem a sua confirmação na conversa.
 - Você pode revogar o acesso em Configurações → Integrações, na Jurid.IA.
+
+## O que as ferramentas do conector podem fazer
+
+O servidor da Jurid.IA tem 135 ferramentas. Sem "permitir ações", o Claude só consulta. Com a permissão, ele também pode:
+
+| Tipo | O que faz |
+|---|---|
+| **Criar e alterar** | Clientes, processos, prazos, compromissos, tarefas, lançamentos, propostas, leads, documentos, monitoramentos e configurações de propostas e de leads |
+| **Enviar** | Manda proposta de honorários ao cliente por e-mail ou gera o link público dela. Envia convite por e-mail para entrar no escritório |
+| **Excluir** | Clientes e o espaço deles, documentos, tarefas, lançamentos, registros de trabalho e leads. Propostas vão para a lixeira |
+| **Mudar acesso** | Convida membros, define o papel deles (inclusive administrador) e aprova ou recusa pedidos de entrada no escritório |
+| **Gastar saldo do plano** | Aceitar um caso do Jurid Leads usa a cota ou créditos já existentes. O chat jurídico usa a cota de IA |
+
+**O que pede confirmação:** excluir clientes, documentos, tarefas, lançamentos, registros de trabalho ou leads, enviar proposta, convidar membro e aceitar caso ficam pendentes até você confirmar na conversa. Ações simples são gravadas na hora e, em geral, podem ser desfeitas.
+
+**O que não faz:** não paga, não transfere dinheiro, não compra créditos, não muda de plano e não publica em redes sociais. O financeiro é só registro contábil. Mensagens de cobrança e pedidos de documentos são apenas redigidos: quem envia é você.
+
+*English: with the user's permission, the server's tools can create and edit firm records; send fee proposals and member invitations by email; delete clients, documents, tasks, ledger entries, work records, leads and proposals; change access by inviting members, setting roles and approving or declining join requests; and consume existing plan quota or credits. They never pay, transfer money or publish. High-risk actions stay pending until the user confirms in the chat.*
 
 ## Uso responsável
 

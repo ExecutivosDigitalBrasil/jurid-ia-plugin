@@ -131,7 +131,6 @@ Levantado em 17/12/2026. Se divergir das ferramentas disponíveis na conversa, v
 | `jurid_confirmar_acao` | Grava uma ação que voltou como `pendente`, só depois de você aprovar |
 | `jurid_cancelar_acao` | Descarta uma ação pendente |
 | `jurid_desfazer_acao` | Desfaz uma ação gravada pelo MCP (`podeDesfazer: true`) |
-| `jurid_desfazer` | Desfaz uma ação gravada pela Júlia, pelo id do registro |
 
 ### Clientes e processos
 | Ferramenta | O que faz |
@@ -215,7 +214,6 @@ Levantado em 17/12/2026. Se divergir das ferramentas disponíveis na conversa, v
 | `jurid_pdf_da_gravacao` | PDF do resumo ou da transcrição de uma gravação |
 | `jurid_reanalisar_gravacao` | Refaz o resumo com outro tipo de reunião |
 | `jurid_alterar_gravacao` | Renomeia a gravação ou troca o cliente |
-| `jurid_cancelar_assinatura` ⚠️ | Cancela um documento em assinatura eletrônica |
 
 ### Escritório
 | Ferramenta | O que faz |

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jurid": {
+      "type": "http",
+      "url": "https://sistema-api.juridia.com.br/api/mcp"
+    }
+  }
+}

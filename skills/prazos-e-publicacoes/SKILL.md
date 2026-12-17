@@ -29,4 +29,4 @@ Com o número CNJ: `jurid_obter_processo_monitorado` (partes, andamentos, prazos
 ## Alterar
 
 - `jurid_atualizar_prazo`: cumprir, descartar, reabrir, mudar data ou responsável. Só marque como cumprido ou descarte quando a pessoa disser expressamente qual prazo; ele deixa de aparecer entre os abertos.
-- `jurid_monitorar`: antes, veja a vaga em `jurid_limites_do_monitoramento`.
+- `jurid_monitorar`: antes, veja a vaga em `jurid_limites_do_monitoramento`. Prefira o número do processo. Ele busca só publicações oficiais do Diário de Justiça. Monitore nome de parte apenas para um caso ou cliente do escritório; pergunte qual é, se não estiver claro. Não use para acompanhar a vida de alguém, como ex-companheiro, vizinho ou funcionário.

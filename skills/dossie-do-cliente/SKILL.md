@@ -1,7 +1,7 @@
 ---
 name: dossie-do-cliente
 description: >
-  Reúne os dados de um cliente do escritório cadastrado na Jurid.IA e consulta as gravações de reuniões e audiências feitas nela. Use quando a pessoa pedir "me atualiza sobre o cliente", "prepara minha reunião com o cliente" ou "o que ficou combinado no atendimento".
+  Reúne os dados de um cliente do escritório cadastrado na Jurid.IA e consulta atendimentos que o escritório já gravou nela (quem grava deve avisar os participantes). Não grava. Use quando a pessoa pedir "me atualiza sobre o cliente", "prepara minha reunião com o cliente" ou "o que ficou combinado no atendimento".
 ---
 
 # Dossiê do cliente e gravações
@@ -24,6 +24,12 @@ Entregue em uma página:
 6. **Para a reunião:** perguntas a fazer e documentos a pedir (quando for preparação).
 
 ## Gravações
+
+As ferramentas só leem gravações já feitas por um usuário do escritório; não iniciam gravação. Os Termos da Jurid.IA exigem que quem grava informe todos os participantes e tenha consentimento ou outra autorização legal.
+
+- Se a pessoa quiser gravar uma reunião, lembre em uma linha de avisar os participantes antes.
+- Não ajude a gravar alguém às escondidas nem a ocultar que houve gravação.
+- Se ficar claro que os participantes não foram avisados, diga isso e recomende avaliar a licitude antes de usar o conteúdo.
 
 1. Ache em `jurid_listar_gravacoes`; comece pelo resumo em `jurid_obter_gravacao`.
 2. Use `jurid_transcricao_da_gravacao` quando precisarem da fala exata, de quem disse, ou quando o resumo não responder. Leia todas as partes antes de afirmar que algo **não** foi dito.

@@ -1,8 +1,8 @@
 {
   "name": "jurid-ia",
   "displayName": "Jurid.IA para Advogados",
-  "version": "1.0.1",
-  "description": "Consulta e, com sua permissão, cria, altera, envia e exclui registros do seu escritório de advocacia na Jurid.IA: prazos, processos, clientes, peças, propostas e financeiro.",
+  "version": "1.0.2",
+  "description": "Consulta e, com sua permissão, cria, altera, envia e exclui registros do seu escritório de advocacia na Jurid.IA: prazos, processos, clientes, peças, propostas e financeiro. Não grava pessoas.",
   "author": {
     "name": "Jurid.IA",
     "email": "suporte@juridia.com.br",

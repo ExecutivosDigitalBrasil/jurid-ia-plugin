@@ -20,7 +20,7 @@ Conecta o Claude ao seu escritório de advocacia na [Jurid.IA](https://www.jurid
 | `painel-do-dia` | Prazos, compromissos e tarefas do dia e da semana |
 | `prazos-e-publicacoes` | Diário de Justiça, contagem de prazo e andamentos |
 | `pecas-e-pesquisa` | Minutas e revisão de peças, jurisprudência e legislação |
-| `dossie-do-cliente` | Situação de um cliente e gravações de atendimento |
+| `dossie-do-cliente` | Situação de um cliente e consulta a atendimentos já gravados (não grava) |
 | `propostas-e-leads` | Propostas de honorários e funil de interessados |
 | `financeiro-e-cobranca` | Registro de contas, honorários e horas |
 
@@ -57,6 +57,21 @@ O servidor da Jurid.IA tem 135 ferramentas. Sem "permitir ações", o Claude só
 **O que não faz:** não paga, não transfere dinheiro, não compra créditos, não muda de plano e não publica em redes sociais. O financeiro é só registro contábil. Mensagens de cobrança e pedidos de documentos são apenas redigidos: quem envia é você.
 
 *English: with the user's permission, the server's tools can create and edit firm records; send fee proposals and member invitations by email; delete clients, documents, tasks, ledger entries, work records, leads and proposals; change access by inviting members, setting roles and approving or declining join requests; and consume existing plan quota or credits. They never pay, transfer money or publish. High-risk actions stay pending until the user confirms in the chat.*
+
+## Gravações e monitoramento: o que envolve outras pessoas
+
+**O plugin não grava ninguém.** Ele não liga microfone, não entra em reunião e não inicia gravação. Só consulta, resume e organiza gravações que um usuário do escritório já fez na Jurid.IA.
+
+- **Os participantes precisam ser avisados.** Pelos [Termos de Uso](https://sistema.juridia.com.br/termos) (seção 6), quem aciona a gravação deve informar todos os participantes e ter consentimento ou outra autorização legal. Gravações proibidas por lei não são permitidas.
+- **Quem vê:** o administrador vê as gravações do escritório; os demais, só as próprias.
+- **Prazo:** em ambientes novos, áudio e vídeo são apagados em 365 dias, prazo que o administrador pode ajustar. Transcrições e resumos ficam até serem excluídos.
+
+**O monitoramento acompanha publicações oficiais, não a vida de pessoas.** Ele busca no Diário de Justiça por número de processo, OAB ou nome de parte, para o advogado não perder prazos dos casos em que atua. Não acompanha localização, mensagens, redes sociais nem aparelhos.
+
+- As pessoas citadas nas publicações **não recebem aviso** desse acompanhamento, porque a fonte é pública e oficial.
+- É proibido usar esses dados para perseguição, discriminação ou fraude (Termos, seção 8.1).
+
+*English: this plugin does not record anyone. It only reads recordings that a firm member already made in Jurid.IA. Under the Terms of Use, whoever starts a recording must inform all participants and have consent or another legal basis. Monitoring only searches the official court gazette by case number, bar number or party name, for the lawyer's own cases; people named in those public notices are not notified. Use for stalking or harassment is prohibited.*
 
 ## Uso responsável
 
